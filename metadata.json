@@ -1,0 +1,6 @@
+{
+  "name": "RESQNET AI",
+  "description": "Emergency response and relief supply-chain coordination platform. When disaster strikes, intelligence delivers hope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
